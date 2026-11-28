@@ -1,0 +1,46 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <link rel="stylesheet" href="style.css">
+    <script>
+        // Если токен уже есть — сразу отправляем на страницу фильмов
+        if (!document.cookie.includes("token=")) {
+            location.replace("../index.html");
+        }
+    </script>
+</head>
+
+<body>
+    <div class="background-img"></div>
+    <div class="overlay"></div>
+
+    <div class="header">
+        <div class="header-name">
+            <img src="../image/logo/Logo.png" alt="" class="company-logo">
+            <span class="company-name">Company Name</span>
+        </div>
+        
+        <div class="header-links">
+            <a href="../blog/index.html" id="feed" class="other">Feed</a>
+            <a href="#" id="pricing" class="other">Pricing</a>
+            <a href="#" id="wishlist" class="other">Wishlist</a>
+            <a href="#" id="profile" class="profile"><img src="../image/secret-logo/Avatar.png" alt=""></a>
+            
+            <button id="logout-btn" class="logout-button">Exit</button>
+        </div>
+    </div>
+
+
+    <template id="comment-template">
+        <div class="comment">
+            <span class="comment-email"></span>
+            <h3 class="comment-title"></h3>
+            <p class="comment-text"></p>
+        </div>
+    </template>
+
+</body>
+</html>

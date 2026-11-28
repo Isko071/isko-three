@@ -1,0 +1,101 @@
+body{
+    margin: 0;
+    padding: 0;
+    display: flex;
+    align-items: center;
+    min-height: 100vh;
+    font-family:'Open Sans', sans-serif;
+    flex-direction: column;
+    overflow-x: hidden;
+}
+.background-img{
+    z-index: -5;
+    width: 100vw;
+    height: 1080px;
+    background-image:url(/image/background/background.jpg);
+    position: absolute;
+    background-size: cover;
+    background-position: center;
+}
+
+.overlay {
+    background-color:#0007;
+    z-index: -4;
+    width: 100vw;
+    height: 1080px;
+    position: absolute;
+    background-size: cover;
+    background-position: center;
+}
+
+.header{
+    background-color: #111715;
+    width: 100vw;
+    height: 100px;
+    top : 0;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    margin-bottom: 50px;
+    gap: 449px;
+}
+
+
+.company-logo {
+    width: 42px;
+    height: 42px;
+    border-radius: 50%;
+    display: flex;
+}
+.profile {
+    width: 50px;
+    height: 50px;
+    border-radius: 50%;
+    display: flex;
+    margin-left: 10px;
+}
+/* Стили для левой группы */
+.header-name {
+  display: flex;
+  align-items: center;
+  gap: 16px;
+}
+
+/* Стили для правой группы */
+.header-links {
+  display: flex;
+  align-items: center;
+}
+
+
+.company-name {
+    font-size: 32px;
+    font-weight: 400;
+    color: white;
+}
+.other {
+    font-size: 20px;
+    font-weight: 400;
+    color: white;
+    background-color: #111715;
+    text-decoration: none;
+    margin-right: 30px;
+}
+
+.logout-button {
+    background-color: transparent;
+    border: 1px solid #ff7e7e; /* Цвет как у аватара или красный */
+    color: #ff7e7e;
+    padding: 5px 15px;
+    border-radius: 8px;
+    cursor: pointer;
+    font-size: 14px;
+    margin-left: 10px; /* Отступ от кружочка "A" */
+    transition: 0.3s;
+}
+
+.logout-button:hover {
+    background-color: #ff7e7e;
+    color: white;
+}
+
