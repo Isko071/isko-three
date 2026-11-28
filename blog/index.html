@@ -24,7 +24,7 @@
         </div>
         
         <div class="header-links">
-            <a href="../blog/index.html" id="feed" class="other">Feed</a>
+            <a href="#" id="feed" class="other">Feed</a>
             <a href="#" id="pricing" class="other">Pricing</a>
             <a href="#" id="wishlist" class="other">Wishlist</a>
             <a href="#" id="profile" class="profile"><img src="../image/secret-logo/Avatar.png" alt=""></a>
@@ -33,7 +33,42 @@
         </div>
     </div>
 
+    <main class="content">
+        <div class="posts" id="posts"></div>
+    </main>
 
+    <template id="post-template">
+        <article class="post">
+            <header class="post-header">
+                <div class="post-author">
+                    <img src="../image/blog-img/user.png" alt="" class="post-icon">
+                    <span class="post-author-name">
+                        <span class="post-name"></span>
+                        <span class="post-username"></span>
+                    </span>
+                </div>
+                <div class="post-company">
+                    <img src="../image/blog-img/company.png" alt="" class="post-icon">
+                    <span class="post-company-name"></span>
+                </div>
+                <button type="button" class="share-button">
+                    <img src="../image/blog-img/share.png" alt="Share" class="post-icon">
+                </button>
+            </header>
+        
+            <h2 class="post-title"></h2>
+            <p class="post-text"></p>
+        
+            <section class="comments">
+                <div class="comments-header">
+                    <img src="../image/blog-img/comments.png" alt="" class="post-icon">
+                    <span>Comments (<span class="comments-count"></span>)</span>
+                </div>
+                <div class="comments-list"></div>
+                <button type="button" class="show-more-button">show more</button>
+            </section>
+        </article>
+    </template>
     <template id="comment-template">
         <div class="comment">
             <span class="comment-email"></span>
