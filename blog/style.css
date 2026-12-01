@@ -14,7 +14,7 @@ body{
     width: 100vw;
     height: 1080px;
     background-image:url(/image/background/background.jpg);
-    position: absolute;
+    position: fixed;
     background-size: cover;
     background-position: center;
 }
@@ -24,7 +24,7 @@ body{
     z-index: -4;
     width: 100vw;
     height: 1080px;
-    position: absolute;
+    position: fixed;
     background-size: cover;
     background-position: center;
 }
@@ -223,4 +223,8 @@ body{
     line-height: 14px;
     color: #4F4F4F;
     white-space: pre-line;
+}
+
+.hidden {
+    display: none;
 }
